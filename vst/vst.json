@@ -16,7 +16,8 @@
     "HAS_DISPLAY_REV": 1,
     "DISPLAY_REV_NO_UPDATE": 1,
     "PARAM_TEXT_MAX": 48,
-    "ENGINE_LATENCY": 128
+    "ENGINE_LATENCY": 128,
+    "PROGRAM_TAGS": "\"Arps & Sequences=ARP;Atmospheres=ATM;Bass=BAS;Chimes=CHM;Chiptune=CHP;Drones=DRN;Drums=DRM;Instruments=INS;Keys=KEY;Leads=LD;Organ=ORG;Pads=PAD;SFX=SFX;Stabs=STB\""
   },
   "build": {
     "root": "..",
@@ -92,7 +93,6 @@
   "au_vendor": "3dthc",
   "au_manufacturer": "3Dth",
   "tile": "tile.png",
-  "xpl_presets": "xpl",
   "xpl_skip": "^USER \\d+ \\(empty\\)$",
   "xpl_category": "engine"
 }
