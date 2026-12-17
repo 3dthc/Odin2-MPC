@@ -5,6 +5,5 @@
   <PLUGIN name="Odin 2" descriptiveName="Odin 2" format="VST" category="Synth" manufacturer="3dthc"
           version="1.0" file="%payload-path%/3dthc - VST - Odin 2/odin2.so" uid="4f64324d" isInstrument="1" fileTime="0"
           infoUpdateTime="0" numInputs="0" numOutputs="2" isShell="0"/>
-  <preset>Blinking Pad [Photonic]</preset>
   <state>182.CMlaKA....fQBMDZ....A7DYxzD..L.5....A...............................................................................................................................................................................V7FYo4lLsA2X8DiBvIWYyUFc8LCMJ..</state>
 </pluginstate>
