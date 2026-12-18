@@ -25,13 +25,13 @@ on:
 
 jobs:
   vst:
-    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@aba89f9eecc99dd6f9b460ea16d77c35bbea623d
+    uses: 3dthc/mpc-vst-plugins/.github/workflows/vst-release.yml@57cf17703f81816b072e0bccde04b49b02595878
     permissions: { contents: write }
     secrets: inherit   # optional Apple signing/notarization (mpc-vst-plugins docs/DESKTOP_VST3.md)
     with:
       tag: odin2-v${{ inputs.version }}
       version: ${{ inputs.version }}
-      tools_ref: aba89f9eecc99dd6f9b460ea16d77c35bbea623d
+      tools_ref: 57cf17703f81816b072e0bccde04b49b02595878
       vst_dir: vst
       build: '"$MPC_VST/tools/build_port.sh" vst/vst.json'
       host_test: '"$MPC_VST/tools/test_port.sh" vst/vst.json'
